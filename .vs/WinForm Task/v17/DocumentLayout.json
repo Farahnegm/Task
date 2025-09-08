@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Task\\WinForm Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|e:\\task\\winform task\\winform task\\services\\iprocessterminator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|solutionrelative:winform task\\services\\iprocessterminator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|e:\\task\\winform task\\winform task\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|solutionrelative:winform task\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|e:\\task\\winform task\\winform task\\services\\processterminator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|solutionrelative:winform task\\services\\processterminator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|e:\\task\\winform task\\winform task\\services\\processservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|solutionrelative:winform task\\services\\processservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|e:\\task\\winform task\\winform task\\repository\\iprocessrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|solutionrelative:winform task\\repository\\iprocessrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|e:\\task\\winform task\\winform task\\repository\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC0ADE2-83EB-498F-8186-61C932C74B4C}|WinForm Task\\WinForm Task.csproj|solutionrelative:winform task\\repository\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcessTerminator.cs",
+              "DocumentMoniker": "E:\\Task\\WinForm Task\\WinForm Task\\Services\\ProcessTerminator.cs",
+              "RelativeDocumentMoniker": "WinForm Task\\Services\\ProcessTerminator.cs",
+              "ToolTip": "E:\\Task\\WinForm Task\\WinForm Task\\Services\\ProcessTerminator.cs",
+              "RelativeToolTip": "WinForm Task\\Services\\ProcessTerminator.cs",
+              "ViewState": "AgIAABgAAAAAZmZmZmYSwBsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:16:13.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IProcessTerminator.cs",
+              "DocumentMoniker": "E:\\Task\\WinForm Task\\WinForm Task\\Services\\IProcessTerminator.cs",
+              "RelativeDocumentMoniker": "WinForm Task\\Services\\IProcessTerminator.cs",
+              "ToolTip": "E:\\Task\\WinForm Task\\WinForm Task\\Services\\IProcessTerminator.cs",
+              "RelativeToolTip": "WinForm Task\\Services\\IProcessTerminator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:16:00.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "E:\\Task\\WinForm Task\\WinForm Task\\Repository\\FileRepository.cs",
+              "RelativeDocumentMoniker": "WinForm Task\\Repository\\FileRepository.cs",
+              "ToolTip": "E:\\Task\\WinForm Task\\WinForm Task\\Repository\\FileRepository.cs",
+              "RelativeToolTip": "WinForm Task\\Repository\\FileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:59:48.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProcessRepository.cs",
+              "DocumentMoniker": "E:\\Task\\WinForm Task\\WinForm Task\\Repository\\IProcessRepository.cs",
+              "RelativeDocumentMoniker": "WinForm Task\\Repository\\IProcessRepository.cs",
+              "ToolTip": "E:\\Task\\WinForm Task\\WinForm Task\\Repository\\IProcessRepository.cs",
+              "RelativeToolTip": "WinForm Task\\Repository\\IProcessRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:59:26.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProcessService.cs",
+              "DocumentMoniker": "E:\\Task\\WinForm Task\\WinForm Task\\Services\\ProcessService.cs",
+              "RelativeDocumentMoniker": "WinForm Task\\Services\\ProcessService.cs",
+              "ToolTip": "E:\\Task\\WinForm Task\\WinForm Task\\Services\\ProcessService.cs",
+              "RelativeToolTip": "WinForm Task\\Services\\ProcessService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:58:54.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Task\\WinForm Task\\WinForm Task\\Form1.cs",
+              "RelativeDocumentMoniker": "WinForm Task\\Form1.cs",
+              "ToolTip": "E:\\Task\\WinForm Task\\WinForm Task\\Form1.cs",
+              "RelativeToolTip": "WinForm Task\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:09:02.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
